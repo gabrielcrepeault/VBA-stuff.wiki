@@ -7,4 +7,5 @@ All the code of the VBA Apps is available through the .xlsm file. You can refer 
 ## List of VBA Apps wiki
 
 * [budget_simulator](https://github.com/gabrielcrepeault/VBA-apps/wiki/budget_simulator)
+* [Gestion Absence](https://github.com/gabrielcrepeault/VBA-apps/wiki/gestion-absence)
 
